@@ -53,3 +53,8 @@ Para esta práctica tenía que conseguir hacer programa en el que cuando un obje
 Aquí necesitó crear un código parecido al anterior pero el led debe de iluminarse progresivamente según se acerca al ultrasonidos.
 
 ![](Imágenes/walpurgisnatch.PNG)
+
+# Control de límite de detección para encendido de led🎛️📡📈💡
+Esta práctica es como la primera práctica de ultrasonidos pero un potenciómetro cambia la distancia a la que el led se enciende
+
+![](Imágenes/saizendaisekai.PNG)
