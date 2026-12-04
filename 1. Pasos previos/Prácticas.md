@@ -58,3 +58,6 @@ Aquí necesitó crear un código parecido al anterior pero el led debe de ilumin
 Esta práctica es como la primera práctica de ultrasonidos pero un potenciómetro cambia la distancia a la que el led se enciende
 
 ![](Imágenes/saizendaisekai.PNG)
+
+# Servomotor⚙️
+En esta práctica se debe cambiar las posiciones y aprender a usar un servomotor.
