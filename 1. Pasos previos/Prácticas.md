@@ -61,3 +61,7 @@ Esta práctica es como la primera práctica de ultrasonidos pero un potenciómet
 
 # Servomotor⚙️
 En esta práctica se debe cambiar las posiciones y aprender a usar un servomotor.
+
+![](Imágenes/schemacraft.png)
+
+![](Imágenes/zwei.PNG)
