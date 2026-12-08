@@ -33,6 +33,7 @@ En esta práctica debemos hacer aparecer distintos valores del 0 al 1023 en el m
 
 # Mapeado de datos del potenciómetro🗺️🎛️
 En esta práctica el objetivo es traducir los valores de 0/1023 a 0/100 con la función de mapeado.
+
 ![](Imágenes/Soleil.png)
 
 [![](https://img.youtube.com/5j6acxE6GcQ/0.jpg)](https://www.youtube.com/watch?v=5j6acxE6GcQ)
